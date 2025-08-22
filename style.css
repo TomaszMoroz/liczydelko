@@ -1,0 +1,230 @@
+/* style.css - styl nowoczesny, responsywny */
+body {
+  margin: 0;
+  font-family: 'Open Sans', Arial, sans-serif;
+  background: #f7f8fa;
+  color: #222;
+}
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+header {
+  background: #fff;
+  border-bottom: 1px solid #e0e0e0;
+}
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+.logo {
+  font-weight: bold;
+  font-size: 1.3rem;
+  letter-spacing: 2px;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+nav a {
+  text-decoration: none;
+  color: #222;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+nav a:hover {
+  color: #bfa046;
+}
+.hero {
+  background: #22344a;
+  color: #fff;
+  padding: 60px 0 40px 0;
+}
+.hero-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+}
+.hero-text {
+  flex: 1 1 350px;
+}
+.hero-text h1 {
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+}
+.btn-main {
+  background: #bfa046;
+  color: #fff;
+  padding: 15px 30px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: background 0.2s;
+}
+.btn-main:hover {
+  background: #a88d36;
+}
+.hero-image img {
+  max-width: 350px;
+  border-radius: 10px;
+  box-shadow: 0 4px 24px rgba(34,52,74,0.08);
+}
+.about {
+  background: #fff;
+  padding: 60px 0;
+}
+.about-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: flex-start;
+}
+.about-text {
+  flex: 1 1 300px;
+}
+.about-text h2 {
+  margin-top: 0;
+}
+.about-text ul {
+  padding-left: 20px;
+}
+.btn-secondary {
+  background: #22344a;
+  color: #fff;
+  padding: 10px 22px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 20px;
+  display: inline-block;
+}
+.about-images {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.about-images img {
+  width: 120px;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(34,52,74,0.08);
+}
+.about-how {
+  flex: 1 1 200px;
+  background: #f7f8fa;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(34,52,74,0.04);
+}
+.offer {
+  background: #22344a;
+  color: #fff;
+  padding: 60px 0;
+}
+.offer h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+.offer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+.offer-item {
+  background: #2d4666;
+  border-radius: 8px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 2px 12px rgba(34,52,74,0.06);
+}
+.offer-item img {
+  width: 48px;
+  margin-bottom: 15px;
+}
+.passion {
+  background: #fff;
+  padding: 60px 0;
+}
+.passion h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+.passion-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+.passion-item {
+  background: #f7f8fa;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 12px rgba(34,52,74,0.04);
+}
+.passion-item img {
+  width: 100%;
+  max-width: 180px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+.blog {
+  background: #fff;
+  padding: 60px 0;
+}
+.blog-placeholder {
+  background: #f7f8fa;
+  border-radius: 8px;
+  padding: 40px;
+  text-align: center;
+  color: #888;
+  font-size: 1.1rem;
+}
+.contact {
+  background: #22344a;
+  color: #fff;
+  padding: 60px 0;
+}
+.contact-map img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+.contact-info {
+  font-size: 1.1rem;
+}
+footer {
+  background: #1a2533;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.95rem;
+}
+@media (max-width: 900px) {
+  .hero-content, .about-content {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .offer-grid, .passion-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 600px) {
+  .container {
+    width: 98%;
+  }
+  .offer-grid, .passion-grid {
+    grid-template-columns: 1fr;
+  }
+  .nav-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
